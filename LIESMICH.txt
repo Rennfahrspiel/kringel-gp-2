@@ -1,0 +1,13 @@
+KRINGEL GP 2 - Version fuer die eigene Webseite
+
+1. Lade ALLE Dateien aus diesem Ordner zusammen auf deine Webseite (https ist noetig).
+   Die Startdatei ist index.html. Einfach doppelklicken geht auch, dann aber ohne Online.
+2. Oeffne das Spiel, tippe auf "Zusammen", dann "Online" und "Raum oeffnen".
+3. Kopiere den Einladungslink und schick ihn deinen Freunden. Sie brauchen kein Konto.
+
+Gut zu wissen
+- Der Gastgeber muss das Spiel offen lassen, sonst geht der Raum zu.
+- Die Verbindung laeuft direkt zwischen den Geraeten. Zum Finden dient der kostenlose
+  Vermittlungsdienst von PeerJS (0.peerjs.com). Mitspieler koennen dabei technisch die
+  IP-Adresse der anderen sehen. In manchen Schul- oder Firmennetzen ist das gesperrt.
+- Verwendete Bibliotheken: Three.js und PeerJS, beide MIT-Lizenz.
